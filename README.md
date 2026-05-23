@@ -111,3 +111,5 @@ AI-powered applications, and modern backend architecture.
 ### Code • Build • Learn • Repeat 🚀
 
 </div>
+## Note
+A Projects section should be added here, since recruiters often check projects first.
