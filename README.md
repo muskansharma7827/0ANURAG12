@@ -1,115 +1,167 @@
-<div align="center">
+<h1 align="center">Hi 👋, I'm Anurag Yadav</h1>
 
-# Anurag Yadav
+<h3 align="center">
+Java Developer • Backend Development • Problem Solver
+</h3>
 
-### Backend Developer • AI/ML Enthusiast • Cloud Engineer
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Spring+Boot+Developer;REST+API+Developer;500%2B+LeetCode+Problems;Currently+Learning+AWS+and+System+Design" />
+</p>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=3000&color=58A6FF&center=true&vCenter=true&width=700&lines=Java+Developer;Backend+Engineer;AI+%2F+ML+Explorer;Cloud+Enthusiast;Building+cool+things+🚀" />
-
-<br/>
 <p align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anurag-yadav-1752a8348/)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aanuragyadav242@gmail.com)
-<img src="https://komarev.com/ghpvc/?username=Anurag-Yadav&style=for-the-badge&color=blue"/>
+<a href="https://www.linkedin.com/in/anurag-yadav-1752a8348/">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
+</a>
+
+<a href="mailto:aanuragyadav242@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=0ANURAG12&style=for-the-badge&color=blue"/>
 
 </p>
-</div>
 
 ---
 
-## About Me
+# 👨‍💻 About Me
 
-<div align="center">
+🎓 Computer Science undergraduate passionate about backend development.
 
-Backend-focused developer passionate about scalable systems,  
-AI-powered applications, and modern backend architecture.
+I enjoy building production-style backend applications using **Java**, **Spring Boot**, and **PostgreSQL**, while continuously improving my understanding of software engineering, scalable architectures, and backend system design.
 
-</div>
+I've also explored Retrieval-Augmented Generation (RAG) using Ollama and ChromaDB while learning how AI can be integrated into backend applications.
 
-<br>
-
-- 🚀 Building backend systems using **Java, Spring, Node.js & FastAPI**
-- ☁️ Exploring **AWS, cloud infrastructure & deployment systems**
-- 🤖 Interested in **AI/ML applications and intelligent systems**
-- 🧠 Learning more about **distributed systems & scalable architecture**
-- 🌙 Most productive during late-night coding sessions
+- 💻 Building backend applications using Java & Spring Boot
+- 🌱 Learning Spring Security, JWT, AWS & System Design
+- 🧩 Solved **500+ LeetCode** problems
+- 🚀 Always learning through projects
 
 ---
 
-## Tech Stack
+# 🚀 Featured Projects
 
-<div align="center">
+## 🛒 Spring Boot E-Commerce API
 
-### Languages
-<img src="https://skillicons.dev/icons?i=java,python,javascript,kotlin" />
+**Java • Spring Boot • PostgreSQL • Docker**
 
-<br><br>
+✔ REST APIs
 
-### Backend & Frameworks
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,spring" />
+✔ Layered Architecture
 
-<br><br>
+✔ DTO Validation
 
-### Databases
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,firebase" />
+✔ Swagger Documentation
 
-<br><br>
+✔ Order Management
 
-### Cloud & DevOps
-<img src="https://skillicons.dev/icons?i=aws,docker,git,github,gitlab,vercel" />
+🔗 **Repository**
 
-<br><br>
-
-### AI / ML
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
-
-</div>
+https://github.com/0ANURAG12/springboot-ecommerce-api
 
 ---
 
-## Current Focus
+# 🛠 Tech Stack
 
-<div align="center">
+## Languages
 
-| Area | Focus |
-|------|------|
-| 🚀 Backend | REST APIs • Authentication • Scalable Architecture |
-| ☁️ Cloud | AWS • Deployment Pipelines • Docker |
-| 🤖 AI/ML | Model Integration • Inference APIs • AI Apps |
+<p>
 
-</div>
+<img src="https://skillicons.dev/icons?i=java"/>
 
+<!-- <img src="https://skillicons.dev/icons?i=python"/> -->
+
+</p>
+
+## Backend
+
+<p>
+  
+<img src="https://skillicons.dev/icons?i=spring"/>
+
+</p>
+
+## Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=postgres"/>
+
+<img src="https://skillicons.dev/icons?i=mongodb"/>
+
+</p>
+
+## Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git"/>
+
+<img src="https://skillicons.dev/icons?i=github"/>
+
+<img src="https://skillicons.dev/icons?i=docker"/>
+
+<img src="https://skillicons.dev/icons?i=aws"/>
+
+<img src="https://skillicons.dev/icons?i=idea"/>
+
+<img src="https://skillicons.dev/icons?i=pycharm"/>
+
+<img src="https://skillicons.dev/icons?i=vscode"/>
+
+</p>
 
 ---
 
-## Random Dev Quote
+# 📚 Currently Learning
 
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
-
-</div>
-
----
-
-## Fun Stuff
-
-<div align="center">
-
-☕ Coffee-driven debugging  
-🌙 Most productive at night  
-⚔️ Riot Games fan  
-🚀 Building cool things on the internet  
-
-</div>
+- Spring Security
+- JWT Authentication
+- AWS
+- Docker
+- System Design
+- Design Patterns
 
 ---
 
-<div align="center">
+# 💻 Coding Profiles
+[![LeetCode](https://img.shields.io/badge/LeetCode-500%2B%20Problems-orange?style=for-the-badge&logo=leetcode)](YOUR_LEETCODE_URL)
 
-### Code • Build • Learn • Repeat 🚀
+[![GitHub](https://img.shields.io/badge/GitHub-0ANURAG12-black?style=for-the-badge&logo=github)](https://github.com/0ANURAG12)
 
-</div>
-## Note
-A Projects section should be added here, since recruiters often check projects first.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anurag%20Yadav-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/anurag-yadav-1752a8348)
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=0ANURAG12&theme=tokyo-night&hide_border=true"/>
+</p>
+
+# 🏆 Highlights
+
+🏆 500+ LeetCode Problems Solved
+
+💻 Java Backend Development
+
+🚀 Backend Projects
+
+📚 Learning Spring Security & AWS
+
+⭐ Open to Collaboration
+
+---
+# 🎯 Current Goals
+
+- Build production-ready Spring Boot projects
+- Learn Spring Security & JWT
+- Learn AWS fundamentals
+- Strengthen System Design knowledge
+- Contribute to Open Source
+<p align="center">
+
+### Thanks for visiting! ⭐
+
+Always open to learning, collaborating, and building great backend software.
+
+</p>
